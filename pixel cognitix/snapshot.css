@@ -1,0 +1,37 @@
+.bgcolor {
+    background-color: white;
+}
+
+.snapshot {
+    display: flex;
+    gap: 60px;
+    padding-top: 60px;
+    padding-left: 30px;
+    padding-bottom: 20px;
+}
+
+.snapshot-focus {
+    width: 220px;
+    height: 160px;
+    background: linear-gradient(135deg, #fff1d6, #d6b07a);
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+    opacity: 0.5;
+    transform: scale(0.5);
+    transition: all 0.6s ease;
+}
+
+.snapshot-focus.active {
+  opacity: 1;
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(120, 70, 20, 0.4);
+}
+
+.snapshot-focus {
+    margin-bottom: 0;
+}
+
+.snapshot-focus p{
+    color: #6b3a1e;
+}

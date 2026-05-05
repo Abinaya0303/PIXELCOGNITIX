@@ -1,0 +1,51 @@
+.footer {
+    display: flex;
+    gap: 120px;
+    padding-bottom: 50px;
+    background-image: linear-gradient(to right, #8C4C26, #450E07);
+    color: white;
+    padding-left: 40px;
+}
+
+.links a{
+    text-decoration: none;
+    color: white;
+}
+
+.foot-left2{
+padding-top: 40px;
+}
+
+.foot-right{
+    padding-top: 40px;
+}
+
+.foot-right2{
+    padding-top: 40px;
+}
+
+.foot-right2 p{
+    padding-top: 20px;
+}
+
+.foot-left img{
+    height: 170px;
+    width: 220px;
+    margin-top: 0;
+}
+
+.foot-left p{
+    margin-top: 0;
+    font-size: 18px;
+    padding-left: 40px;
+}
+
+h15{
+    color: #d4a12b;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.foot-right i{
+    padding-right: 10px;
+}
